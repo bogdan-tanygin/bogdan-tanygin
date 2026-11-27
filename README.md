@@ -33,3 +33,10 @@ This GitHub profile is intended to document research-related code and methodolog
 - **Website:** [aminera.eu](https://aminera.eu)
 - **ORCID:** [0000-0003-4042-1144](https://orcid.org/0000-0003-4042-1144)
 - **Google Scholar:** [Bogdan Tanygin – publications & citations](https://scholar.google.com.ua/citations?user=xCjS2wIAAAAJ&hl=en)
+<a href="http://deeptech.business" title="Deeptech">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bogdan-tanygin/spacetime-sym/main/docs/source/_static/images/dt_logo_white.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bogdan-tanygin/spacetime-sym/main/docs/source/_static/images/dt_logo_black.png">
+    <img src="https://raw.githubusercontent.com/bogdan-tanygin/spacetime-sym/main/docs/source/_static/images/dt_logo_black.png" alt="Deeptech logo" width="120">
+  </picture>
+</a>
